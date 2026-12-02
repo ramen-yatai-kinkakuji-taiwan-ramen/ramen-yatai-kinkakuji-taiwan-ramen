@@ -7,8 +7,7 @@ const siteUrl =
 
 const title =
   "らーめん屋台｜金閣寺 Taiwan Ramen | 京都・北野白梅町の台湾ラーメン";
-const description =
-  "らーめん屋台｜金閣寺 Taiwan Ramenは、京都市北区大将軍東鷹司町のラーメン店です。台湾ラーメン、チャーシュー入り台湾ラーメン、アパッチ、営業時間、予約、アクセス情報を掲載しています。";
+const description = "京都・大将軍、北野白梅町から歩いて約5分。台湾ラーメンと一品料理を楽しむ夜の屋台。夕食から深夜の一杯まで、18時から翌2時まで営業しています。";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -23,7 +22,7 @@ export const metadata: Metadata = {
     url: siteUrl,
     siteName: "らーめん屋台｜金閣寺 Taiwan Ramen",
     locale: "ja_JP",
-    type: "website"
+    type: "website", images: ["https://ramen-yatai-kinkakuji-taiwan-ramen.vercel.app/images/refresh-hero.jpg"]
   },
   twitter: {
     card: "summary",
